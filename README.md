@@ -1,0 +1,2 @@
+# 02_PLANEACION_18_Dise-o_Modelo_Conceptual_Bajo_Paradigma_Orientado_Objetos
+Material apoyo.
